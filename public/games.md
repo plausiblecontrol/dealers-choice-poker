@@ -4,6 +4,7 @@ Table of Contents
 - [In Between](#in-between)
 - [5Card Stud](#5card-stud)
 - [(High or Low) Chicago ](#high-or-low-chicago)
+- [Lonely Hearts](#lonely-hearts)
 - [Shipwreck (Nick Wins)](#shipwreck-nick-wins)
 - [Baseball](#baseball)
 - [Shifty](#shifty)
@@ -104,6 +105,13 @@ Table of Contents
 ### Variation:
  1. The Showdown
     * The pot is split between the player with the best 5 card poker hand (the winner) and the player who has the best (High or Low) Spade in their hole. This might be the same player. Best 5 card hand takes the lowest remainder from the pot split.
+
+# Lonely Hearts
+### Type: 7Card Stud
+### Wilds: None
+### Variation:
+ 1. The Showdown
+    * Played like Low Chicago (Shady Spade), but with Hearts. The pot is split between the player with the best 5 card poker hand (the winner) and the player who has the lowest Heart in their hole. This might be the same player. Best 5 card hand takes the lowest remainder from the pot split.
 
 # Shipwreck (Nick Wins)
 ### Type: 7Card Stud
