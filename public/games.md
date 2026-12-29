@@ -19,6 +19,7 @@ Table of Contents
 - [Jacks to Open](#jacks-to-open)
 - [Trips to Win](#trips-to-win)
 - [Jacks to Open, Trips to Win](#jacks-to-open-trips-to-win)
+- [Twist of Fate](#twist-of-fate)
 
 ---
 
@@ -261,4 +262,16 @@ Table of Contents
 ### Variations:
  1. First Draw & Showdown are adjusted per Jacks to Open and Trips to Win rulings.
     * May the poker lords have mercy on your Dealer's soul for how much they will be redealing.
+
+# Twist of Fate
+### Type: 5Card Draw
+### Wilds: None
+### Variation:
+ 1. The Twist
+    * After the First Bet and before the First Draw, the dealer flips the top card of the deck face up for everyone to see.
+    * If the card is Red (Heart or Diamond), the best high hand wins the pot.
+    * If the card is Black (Spade or Club), the best low hand wins the pot. Dealer decides how low hands are ranked, per the 'Played with Low Hand' adjustment.
+    * The flipped card is out of play and is not part of anyone's hand.
+ 2. First Draw, Second Bet, and Showdown
+    * Play continues like normal 5Card Draw, with the winner decided by the Twist.
 
